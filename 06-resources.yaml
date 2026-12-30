@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: resources
+spec:
+  containers:
+  - name: nginx
+    image: nginx:1.23.3
+    resources:
+    # soft limit for the container
+      requests:
+        cpu: "60m"
+        memory: "128Mi"
+    # hard limit for the container
+      limits:
+        cpu: "500m"
+        memory: "256Mi"
