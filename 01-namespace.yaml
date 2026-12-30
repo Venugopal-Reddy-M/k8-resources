@@ -1,5 +1,5 @@
-apiVesrion:v1
-kind: Namespace
+apiVersion:v1
+kind:Namespace
 metadata:
    name: roboshop
    labels:
